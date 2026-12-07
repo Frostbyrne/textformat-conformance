@@ -1,0 +1,23 @@
+{
+  "java-commons-csv-default": ["./run-java", "commons-csv-default"],
+  "java-commons-csv-rfc4180": ["./run-java", "commons-csv-rfc4180"],
+  "java-opencsv": ["./run-java", "opencsv"],
+  "java-opencsv-rfc4180": ["./run-java", "opencsv-rfc4180"],
+  "java-fastcsv": ["./run-java", "fastcsv"],
+  "java-univocity": ["./run-java", "univocity"],
+  "java-jackson-csv": ["./run-java", "jackson-csv"],
+  "java-instant-parse": ["./run-java", "java-instant-parse"],
+  "java-offsetdatetime-parse": ["./run-java", "java-offsetdatetime-parse"],
+  "java-zoneddatetime-parse": ["./run-java", "java-zoneddatetime-parse"],
+  "java-iso-date-time": ["./run-java", "java-iso-date-time"],
+  "dotnet-csvhelper": ["./run-dotnet", "csvhelper"],
+  "dotnet-csvhelper-autodetect": ["./run-dotnet", "csvhelper-autodetect"],
+  "dotnet-textfieldparser": ["./run-dotnet", "textfieldparser"],
+  "dotnet-sylvan": ["./run-dotnet", "sylvan"],
+  "dotnet-sylvan-autodetect": ["./run-dotnet", "sylvan-autodetect"],
+  "dotnet-dto-parse": ["./run-dotnet", "dotnet-dto-parse"],
+  "dotnet-dto-parseexact-o": ["./run-dotnet", "dotnet-dto-parseexact-o"],
+  "dotnet-dto-parseexact-iso": ["./run-dotnet", "dotnet-dto-parseexact-iso"],
+  "dotnet-xmlconvert": ["./run-dotnet", "dotnet-xmlconvert"],
+  "dotnet-stj": ["./run-dotnet", "dotnet-stj"]
+}

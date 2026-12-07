@@ -1,0 +1,73 @@
+{
+ "impl": "js-fast-csv",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/js/./run",
+  "fast-csv"
+ ],
+ "dir": "harness/js",
+ "version": "js-fast-csv: fast-csv 5.0.8 (@fast-csv/parse 5.0.8) parseString defaults on node 22.23.4",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 3.6,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 252,
+  "CSV_AMBIGUOUS_DIFF|info": 275,
+  "CSV_MISPARSE|serious": 1,
+  "CSV_OK|-": 2292
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 242,
+   "bare-cr": 9,
+   "chars-after-closing-quote": 1
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 202,
+   "bare-cr,non-ascii": 24,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bare-cr,bom": 6,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak,ragged": 4,
+   "blank-line,mixed-eol,ragged,trailing-linebreak": 2,
+   "blank-line,mixed-eol,no-final-linebreak,ragged": 2,
+   "blank-line,mixed-eol,trailing-blank-line,trailing-linebreak": 2,
+   "blank-line,mixed-eol,trailing-linebreak": 1,
+   "blank-line,mixed-eol,ragged,trailing-blank-line,trailing-linebreak": 1,
+   "blank-line,bom,trailing-blank-line,trailing-linebreak": 1
+  },
+  "CSV_MISPARSE": {
+   "bom,no-final-linebreak": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 212,
+   "non-ascii": 25,
+   "bare-cr": 9,
+   "bom": 6
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 232,
+   "blank-line": 43,
+   "trailing-linebreak": 32,
+   "non-ascii": 24,
+   "trailing-blank-line": 19,
+   "ragged": 19,
+   "no-final-linebreak": 11,
+   "mixed-eol": 8,
+   "bom": 7
+  },
+  "CSV_MISPARSE": {
+   "bom": 1,
+   "no-final-linebreak": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

@@ -1,0 +1,94 @@
+{
+ "impl": "js-dayjs-utc",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/js/./run",
+  "dayjs-utc"
+ ],
+ "dir": "harness/js",
+ "version": "js-dayjs-utc: dayjs 1.11.23 dayjs.utc(s) (utc plugin) on node 22.23.4",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.3,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 15,
+  "DT_ACCEPT_INVALID|serious": 121,
+  "DT_OFFSET_POLICY|info": 49,
+  "DT_OK|-": 6566,
+  "DT_PRECISION_LOSS|info": 2767,
+  "DT_REJECT_RFC3339|minor": 66,
+  "DT_WRONG_INSTANT|serious": 452
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "impossible-date": 121,
+   "syntax": 12,
+   "mixed-basic-extended": 3
+  },
+  "DT_OFFSET_POLICY": {
+   "naive-reported-as-utc": 49
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 2767
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 452
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 136
+  },
+  "DT_OFFSET_POLICY": {
+   "local": 49,
+   "date-only": 40,
+   "ordinal-date": 3,
+   "reduced-time": 2,
+   "reduced-date": 2,
+   "leap-nonreal": 1,
+   "leap-second": 1,
+   "basic-format": 1
+  },
+  "DT_PRECISION_LOSS": {
+   "lower-t": 972,
+   "frac>9": 918,
+   "space-sep": 810,
+   "-": 432,
+   "year-0000": 324,
+   "lower-z": 306,
+   "unknown-offset": 306,
+   "local": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29,
+   "lower-t": 2,
+   "lower-z": 2,
+   "space-sep": 1,
+   "unknown-offset": 1,
+   "frac>9": 1,
+   "year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "space-sep": 441,
+   "year-0000": 441,
+   "frac>9": 108,
+   "lower-z": 49,
+   "unknown-offset": 49,
+   "date-only": 11,
+   "local": 11,
+   "ordinal-date": 3
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

@@ -1,0 +1,13 @@
+{
+  "ruby-csv": ["./run", "ruby-csv"],
+  "ruby-time-iso8601": ["./run", "ruby-time-iso8601"],
+  "ruby-datetime-iso8601": ["./run", "ruby-datetime-iso8601"],
+  "ruby-time-new": ["./run", "ruby-time-new"],
+  "php-fgetcsv": ["./run", "php-fgetcsv"],
+  "php-str_getcsv": ["./run", "php-str_getcsv"],
+  "php-date_create": ["./run", "php-date_create"],
+  "php-fromformat-rfc3339": ["./run", "php-fromformat-rfc3339"],
+  "php-fromformat-rfc3339-ext": ["./run", "php-fromformat-rfc3339-ext"],
+  "sqlite3-import": ["./run", "sqlite3-import"],
+  "gnu-date": ["./run", "gnu-date"]
+}

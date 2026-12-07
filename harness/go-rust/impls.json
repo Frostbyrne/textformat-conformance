@@ -1,0 +1,13 @@
+{
+  "go-encoding-csv": ["./bin/goharness", "csv"],
+  "go-encoding-csv-lazyquotes": ["./bin/goharness", "csv-lazy"],
+  "go-time-rfc3339nano": ["./bin/goharness", "rfc3339nano"],
+  "go-time-rfc3339": ["./bin/goharness", "rfc3339"],
+  "rust-csv": ["./bin/rsharness", "csv"],
+  "rust-chrono-rfc3339": ["./bin/rsharness", "chrono-rfc3339"],
+  "rust-chrono-iso": ["./bin/rsharness", "chrono-iso"],
+  "rust-time-rfc3339": ["./bin/rsharness", "time-rfc3339"],
+  "rust-time-iso8601": ["./bin/rsharness", "time-iso8601"],
+  "rust-jiff-timestamp": ["./bin/rsharness", "jiff-timestamp"],
+  "rust-jiff-zoned": ["./bin/rsharness", "jiff-zoned"]
+}

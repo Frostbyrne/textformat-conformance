@@ -1,0 +1,88 @@
+{
+ "impl": "ruby-csv",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "ruby-csv"
+ ],
+ "dir": "harness/misc",
+ "version": "ruby-csv (ruby 3.4.10p104, csv 3.3.5)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 3.0,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 3,
+  "CSV_AMBIGUOUS_DIFF|info": 501,
+  "CSV_OK|-": 1597,
+  "CSV_REJECT_VALID|serious": 719
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-cr": 3
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "mixed-eol,ragged,trailing-linebreak": 159,
+   "mixed-eol,no-final-linebreak,ragged": 153,
+   "bom,trailing-linebreak": 27,
+   "bom,no-final-linebreak": 27,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 20,
+   "mixed-eol,no-final-linebreak,non-ascii,ragged": 20,
+   "ragged,trailing-linebreak": 12,
+   "no-final-linebreak,ragged": 12,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol,trailing-linebreak": 183,
+   "mixed-eol,no-final-linebreak": 165,
+   "trailing-linebreak": 95,
+   "no-final-linebreak": 92,
+   "mixed-eol,non-ascii,trailing-linebreak": 56,
+   "mixed-eol,no-final-linebreak,non-ascii": 54,
+   "non-ascii,trailing-linebreak": 16,
+   "no-final-linebreak,non-ascii": 16,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "bom,trailing-linebreak": 4,
+   "bom,no-final-linebreak": 4,
+   "bom,mixed-eol,non-ascii,trailing-linebreak": 2,
+   "bom,mixed-eol,no-final-linebreak,non-ascii": 2,
+   "blank-line,mixed-eol,trailing-blank-line,trailing-linebreak": 2
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-cr": 3
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "ragged": 413,
+   "mixed-eol": 367,
+   "trailing-linebreak": 260,
+   "no-final-linebreak": 236,
+   "bom": 82,
+   "non-ascii": 48,
+   "blank-line": 40,
+   "trailing-blank-line": 17,
+   "bare-cr": 4,
+   "empty-doc": 1
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol": 492,
+   "trailing-linebreak": 373,
+   "no-final-linebreak": 346,
+   "non-ascii": 146,
+   "bom": 39,
+   "blank-line": 3,
+   "trailing-blank-line": 2
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

@@ -1,0 +1,65 @@
+{
+ "impl": "java-commons-csv-default",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-java",
+  "commons-csv-default"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "Apache Commons CSV 1.14.1 CSVFormat.DEFAULT.parse(Reader)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 2.0,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 246,
+  "CSV_AMBIGUOUS_DIFF|info": 401,
+  "CSV_OK|-": 2173
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 236,
+   "bare-cr": 9,
+   "chars-after-closing-quote": 1
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 202,
+   "bom,trailing-linebreak": 31,
+   "bom,no-final-linebreak": 31,
+   "bare-cr,non-ascii": 24,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bom": 6,
+   "bare-cr,bom": 6,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 212,
+   "non-ascii": 25,
+   "bare-cr": 9
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 232,
+   "bom": 133,
+   "trailing-linebreak": 92,
+   "no-final-linebreak": 70,
+   "mixed-eol": 49,
+   "blank-line": 43,
+   "ragged": 37,
+   "non-ascii": 36,
+   "trailing-blank-line": 19,
+   "empty-doc": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

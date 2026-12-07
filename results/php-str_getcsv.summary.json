@@ -1,0 +1,89 @@
+{
+ "impl": "php-str_getcsv",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "php-str_getcsv"
+ ],
+ "dir": "harness/misc",
+ "version": "php-str_getcsv (php 8.5.8)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 1.3,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 487,
+  "CSV_AMBIGUOUS_DIFF|info": 21,
+  "CSV_MISPARSE|serious": 2237,
+  "CSV_OK|-": 75
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 242,
+   "bare-cr": 235,
+   "unterminated-quote": 6,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 6,
+   "blank-line,trailing-blank-line,trailing-linebreak": 3,
+   "bom,trailing-linebreak": 3,
+   "bom,no-final-linebreak": 3,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 2,
+   "empty-doc,header-schema-only": 1,
+   "bom,empty-doc": 1,
+   "blank-line,bom,trailing-blank-line,trailing-linebreak": 1,
+   "blank-line,ragged,trailing-linebreak": 1
+  },
+  "CSV_MISPARSE": {
+   "no-final-linebreak": 374,
+   "trailing-linebreak": 370,
+   "mixed-eol,trailing-linebreak": 183,
+   "mixed-eol,no-final-linebreak": 165,
+   "mixed-eol,ragged,trailing-linebreak": 159,
+   "mixed-eol,no-final-linebreak,ragged": 153,
+   "ragged,trailing-linebreak": 139,
+   "no-final-linebreak,ragged": 137,
+   "no-final-linebreak,non-ascii": 114,
+   "non-ascii,trailing-linebreak": 112,
+   "mixed-eol,non-ascii,trailing-linebreak": 56,
+   "mixed-eol,no-final-linebreak,non-ascii": 54,
+   "bom,trailing-linebreak": 28,
+   "bom,no-final-linebreak": 28,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 20
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-cr": 235,
+   "-": 221,
+   "non-ascii": 49,
+   "bom": 12
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "trailing-linebreak": 10,
+   "bom": 8,
+   "blank-line": 7,
+   "trailing-blank-line": 6,
+   "bare-cr": 6,
+   "no-final-linebreak": 3,
+   "ragged": 3,
+   "empty-doc": 2,
+   "header-schema-only": 1
+  },
+  "CSV_MISPARSE": {
+   "trailing-linebreak": 1135,
+   "no-final-linebreak": 1102,
+   "mixed-eol": 859,
+   "ragged": 696,
+   "non-ascii": 420,
+   "bom": 113,
+   "blank-line": 34,
+   "trailing-blank-line": 11,
+   "header-schema-only": 2
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

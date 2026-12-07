@@ -1,0 +1,82 @@
+{
+ "impl": "rust-time-iso8601",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "time-iso8601"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust time 0.3.55 OffsetDateTime::parse(Iso8601::DEFAULT)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 19,
+  "DT_LEAP_POLICY|info": 53,
+  "DT_OK|-": 4205,
+  "DT_REJECT_RFC3339|minor": 3896,
+  "DT_REJECT_RFC3339|serious": 1850,
+  "DT_WRONG_INSTANT|serious": 1
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 12,
+   "syntax": 4,
+   "mixed-basic-extended": 3
+  },
+  "DT_LEAP_POLICY": {
+   "real": 35,
+   "nonreal": 18
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "space-sep": 1665,
+   "frac>9": 720,
+   "frac>9,space-sep": 540,
+   "year-0000": 370,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 144,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 15,
+   "leap-second,space-sep": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 19
+  },
+  "DT_LEAP_POLICY": {
+   "leap-second": 53,
+   "leap-real": 35,
+   "leap-nonreal": 18,
+   "basic-format": 2,
+   "unknown-offset": 1,
+   "frac>9": 1,
+   "year-0000": 1,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "space-sep": 2647,
+   "frac>9": 1512,
+   "year-0000": 955,
+   "lower-z": 884,
+   "unknown-offset": 606,
+   "leap-second": 16,
+   "leap-nonreal": 12,
+   "leap-real": 4
+  },
+  "DT_WRONG_INSTANT": {
+   "comma-frac": 1,
+   "frac-minute": 1,
+   "reduced-time": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

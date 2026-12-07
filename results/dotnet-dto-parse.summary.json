@@ -1,0 +1,75 @@
+{
+ "impl": "dotnet-dto-parse",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-dotnet",
+  "dotnet-dto-parse"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "DateTimeOffset.Parse(s, InvariantCulture, RoundtripKind) (.NET 10.0.9)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.3,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 59,
+  "DT_OK|-": 5807,
+  "DT_PRECISION_LOSS|info": 516,
+  "DT_PRECISION_LOSS|serious": 420,
+  "DT_REJECT_RFC3339|minor": 2285,
+  "DT_REJECT_RFC3339|serious": 937
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 56,
+   "mixed-basic-extended": 3
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 516,
+   "rounds-into-other-second": 420
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 937,
+   "year-0000": 693,
+   "space-sep": 419,
+   "space-sep,year-0000": 333,
+   "frac>9": 300,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep": 150,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 59
+  },
+  "DT_PRECISION_LOSS": {
+   "frac>9": 558,
+   "lower-t": 310,
+   "space-sep": 310,
+   "lower-z": 135,
+   "unknown-offset": 135,
+   "-": 93,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 1351,
+   "lower-t": 1012,
+   "space-sep": 1011,
+   "frac>9": 775,
+   "-": 514,
+   "lower-z": 164,
+   "unknown-offset": 163,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

@@ -1,0 +1,66 @@
+{
+ "impl": "dotnet-csvhelper-autodetect",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-dotnet",
+  "csvhelper-autodetect"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "CsvHelper 34.1.0 CsvReader.FromText(HasHeader=false, separator auto-detect) (.NET 10.0.9)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 1.8,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 261,
+  "CSV_AMBIGUOUS_DIFF|info": 275,
+  "CSV_OK|-": 2284
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 242,
+   "bare-cr": 9,
+   "unterminated-quote": 6,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 202,
+   "bare-cr,non-ascii": 24,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bare-cr,bom": 6,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak,ragged": 4,
+   "blank-line,mixed-eol,ragged,trailing-linebreak": 2,
+   "blank-line,mixed-eol,no-final-linebreak,ragged": 2,
+   "blank-line,mixed-eol,trailing-blank-line,trailing-linebreak": 2,
+   "blank-line,mixed-eol,trailing-linebreak": 1,
+   "blank-line,mixed-eol,ragged,trailing-blank-line,trailing-linebreak": 1,
+   "blank-line,bom,trailing-blank-line,trailing-linebreak": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 221,
+   "non-ascii": 25,
+   "bare-cr": 9,
+   "bom": 6
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 232,
+   "blank-line": 43,
+   "trailing-linebreak": 32,
+   "non-ascii": 24,
+   "trailing-blank-line": 19,
+   "ragged": 19,
+   "no-final-linebreak": 11,
+   "mixed-eol": 8,
+   "bom": 7
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

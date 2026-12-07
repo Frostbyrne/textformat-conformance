@@ -1,0 +1,5 @@
+#!/bin/sh
+# usage: ./run IMPL   (see impls.json; harness.mjs header documents each impl)
+D="$(cd "$(dirname "$0")" && pwd)"
+export TZ=UTC LC_ALL=C UV_THREADPOOL_SIZE=1
+exec node --max-semi-space-size=16 --single-threaded-gc "$D/harness.mjs" "$@"

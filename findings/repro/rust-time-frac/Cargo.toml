@@ -1,0 +1,7 @@
+[package]
+name = "time-iso8601-frac"
+version = "0.1.0"
+edition = "2021"
+# Run: cargo run --release
+[dependencies]
+time = { version = "=0.3.55", features = ["parsing"] }

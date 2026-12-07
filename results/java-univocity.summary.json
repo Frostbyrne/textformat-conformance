@@ -1,0 +1,103 @@
+{
+ "impl": "java-univocity",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-java",
+  "univocity"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "univocity-parsers 2.9.1 CsvParser(new CsvParserSettings()).parseAll(Reader) (null->\"\")",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 2.6,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 272,
+  "CSV_AMBIGUOUS_DIFF|info": 265,
+  "CSV_MISPARSE|serious": 220,
+  "CSV_OK|-": 2059,
+  "CSV_REJECT_VALID|serious": 4
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 242,
+   "bare-cr": 20,
+   "unterminated-quote": 6,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 191,
+   "bare-cr,non-ascii": 24,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bare-cr,bom": 6,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak,ragged": 4,
+   "blank-line,mixed-eol,ragged,trailing-linebreak": 2,
+   "blank-line,mixed-eol,no-final-linebreak,ragged": 2,
+   "blank-line,mixed-eol,trailing-blank-line,trailing-linebreak": 2,
+   "blank-line,mixed-eol,trailing-linebreak": 1,
+   "blank-line,mixed-eol,ragged,trailing-blank-line,trailing-linebreak": 1,
+   "bom,empty-doc": 1
+  },
+  "CSV_MISPARSE": {
+   "no-final-linebreak": 53,
+   "trailing-linebreak": 51,
+   "mixed-eol,trailing-linebreak": 25,
+   "mixed-eol,no-final-linebreak": 24,
+   "mixed-eol,ragged,trailing-linebreak": 10,
+   "mixed-eol,no-final-linebreak,ragged": 10,
+   "ragged,trailing-linebreak": 8,
+   "no-final-linebreak,ragged": 8,
+   "non-ascii,trailing-linebreak": 8,
+   "no-final-linebreak,non-ascii": 8,
+   "mixed-eol,non-ascii,trailing-linebreak": 4,
+   "mixed-eol,no-final-linebreak,non-ascii": 4,
+   "bom,trailing-linebreak": 2,
+   "bom,no-final-linebreak": 2,
+   "bom,mixed-eol,trailing-linebreak": 1
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 3,
+   "non-ascii,trailing-linebreak": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 221,
+   "non-ascii": 25,
+   "bare-cr": 20,
+   "bom": 6
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 221,
+   "blank-line": 43,
+   "trailing-linebreak": 32,
+   "non-ascii": 24,
+   "trailing-blank-line": 19,
+   "ragged": 19,
+   "no-final-linebreak": 11,
+   "bom": 8,
+   "mixed-eol": 8,
+   "empty-doc": 1
+  },
+  "CSV_MISPARSE": {
+   "no-final-linebreak": 111,
+   "trailing-linebreak": 109,
+   "mixed-eol": 79,
+   "ragged": 36,
+   "non-ascii": 24,
+   "bom": 6,
+   "control-char": 1
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 4,
+   "non-ascii": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

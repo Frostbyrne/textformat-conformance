@@ -1,0 +1,19 @@
+# Outreach
+
+Ready-to-file upstream reports, one per finding. Searches were done on 2026-12-07; check again before filing. **Respect each project's AI policy** (noted below).
+
+| # | Target | Title | Evidence | AI policy |
+|---|---|---|---|---|
+| 1 | https://github.com/MarkPflug/Sylvan/issues/new | Sylvan.Data.Csv: extra empty record when a quoted bare CR precedes a CRLF at a 32-char buffer boundary | findings/sylvan-data-csv.md | none found |
+| 2 | https://github.com/duckdb/duckdb/issues/new | read_csv: CR inside a quoted field makes newline detection pick \r and valid files are rejected | findings/duckdb.md | **strict: no autonomous agents; a human must write the issue in their own words** |
+| 3 | https://github.com/dotnet/runtime/issues/new | DateTimeOffset.Parse/XmlConvert round 8-or-more-digit fractions into the next second, day or year; 9999-12-31…99999999Z rejected | findings/dotnet-runtime.md | none found |
+| 4 | https://github.com/time-rs/time/issues/new | ISO 8601 parser: fractional minutes and hours computed via floating point (23:59,333Z → :19.979999999) | findings/rust-time.md | **requires human-written communication and disclosure** |
+| 5 | https://github.com/uniVocity/univocity-parsers/issues/new | NUL dropped from the last quoted value without a final newline | findings/univocity-parsers.md | none found (project appears unmaintained) |
+| 6 | https://github.com/C2FO/fast-csv/issues/new | U+FEFF stripped from the last record when there is no final newline | findings/fast-csv.md | none found |
+| 7 | https://github.com/pandas-dev/pandas/issues/new | python engine strips a BOM inside a quoted first field; `""` raises EmptyDataError (C engine is correct) | findings/pandas.md | **disclose tool; human must speak for themselves; run pandas-review** |
+| 8 (comment) | https://github.com/date-fns/date-fns/issues/3194 | parseISO is also 1 ms high before 1970 (same root cause) | findings/date-fns.md | none found |
+
+## Log
+| Date | Item | Status |
+|---|---|---|
+| 2026-12-07 | all | drafted |

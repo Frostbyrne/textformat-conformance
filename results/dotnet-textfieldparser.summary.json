@@ -1,0 +1,91 @@
+{
+ "impl": "dotnet-textfieldparser",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-dotnet",
+  "textfieldparser"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "Microsoft.VisualBasic.FileIO.TextFieldParser SetDelimiters(\",\") (.NET 10.0.9)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 4.1,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 270,
+  "CSV_AMBIGUOUS_DIFF|info": 363,
+  "CSV_MISPARSE|serious": 431,
+  "CSV_OK|-": 1756
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 236,
+   "bare-cr": 33,
+   "chars-after-closing-quote": 1
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 178,
+   "bom,trailing-linebreak": 26,
+   "bom,no-final-linebreak": 26,
+   "bare-cr,non-ascii": 24,
+   "bom,mixed-eol,trailing-linebreak": 12,
+   "bom,mixed-eol,no-final-linebreak": 11,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bom": 6,
+   "bare-cr,bom": 6,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5
+  },
+  "CSV_MISPARSE": {
+   "no-final-linebreak": 103,
+   "trailing-linebreak": 100,
+   "mixed-eol,trailing-linebreak": 48,
+   "mixed-eol,no-final-linebreak": 46,
+   "mixed-eol,ragged,trailing-linebreak": 20,
+   "mixed-eol,no-final-linebreak,ragged": 20,
+   "non-ascii,trailing-linebreak": 18,
+   "ragged,trailing-linebreak": 16,
+   "no-final-linebreak,ragged": 16,
+   "no-final-linebreak,non-ascii": 16,
+   "mixed-eol,non-ascii,trailing-linebreak": 8,
+   "mixed-eol,no-final-linebreak,non-ascii": 8,
+   "bom,trailing-linebreak": 4,
+   "bom,no-final-linebreak": 4,
+   "bom,mixed-eol,trailing-linebreak": 2
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 212,
+   "bare-cr": 33,
+   "non-ascii": 25
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 208,
+   "bom": 119,
+   "trailing-linebreak": 85,
+   "no-final-linebreak": 63,
+   "mixed-eol": 45,
+   "blank-line": 43,
+   "ragged": 37,
+   "non-ascii": 36,
+   "trailing-blank-line": 19,
+   "empty-doc": 1
+  },
+  "CSV_MISPARSE": {
+   "trailing-linebreak": 216,
+   "no-final-linebreak": 215,
+   "mixed-eol": 154,
+   "ragged": 72,
+   "non-ascii": 50,
+   "bom": 12
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

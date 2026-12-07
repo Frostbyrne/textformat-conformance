@@ -1,0 +1,120 @@
+{
+ "impl": "duckdb",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "duckdb"
+ ],
+ "dir": "harness/python",
+ "version": "duckdb 2.0.1 read_csv(header=false, all_varchar=true)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 32.8,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 148,
+  "CSV_AMBIGUOUS_DIFF|info": 417,
+  "CSV_MISPARSE|serious": 297,
+  "CSV_OK|-": 1268,
+  "CSV_REJECT_VALID|serious": 690
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 139,
+   "unterminated-quote": 5,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "mixed-eol,ragged,trailing-linebreak": 158,
+   "mixed-eol,no-final-linebreak,ragged": 153,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 20,
+   "mixed-eol,no-final-linebreak,non-ascii,ragged": 20,
+   "ragged,trailing-linebreak": 16,
+   "no-final-linebreak,ragged": 16,
+   "bare-cr": 7,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,no-final-linebreak": 4,
+   "blank-line,ragged,trailing-linebreak": 3,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 3,
+   "blank-line,trailing-linebreak": 2,
+   "blank-line,no-final-linebreak,ragged": 2,
+   "blank-line,mixed-eol,ragged,trailing-blank-line,trailing-linebreak": 1
+  },
+  "CSV_MISPARSE": {
+   "ragged,trailing-linebreak": 123,
+   "no-final-linebreak,ragged": 121,
+   "non-ascii,ragged,trailing-linebreak": 16,
+   "no-final-linebreak,non-ascii,ragged": 16,
+   "bom,ragged,trailing-linebreak": 4,
+   "bom,no-final-linebreak,ragged": 4,
+   "header-schema-only,no-final-linebreak,ragged": 2,
+   "blank-line,ragged,trailing-linebreak": 2,
+   "blank-line,no-final-linebreak,ragged": 2,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 2,
+   "blank-line,mixed-eol,ragged,trailing-linebreak": 1,
+   "blank-line,mixed-eol,no-final-linebreak,ragged": 1,
+   "mixed-eol,ragged,trailing-linebreak": 1,
+   "bom,no-final-linebreak": 1,
+   "bom,trailing-linebreak": 1
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol,trailing-linebreak": 170,
+   "mixed-eol,no-final-linebreak": 152,
+   "trailing-linebreak": 95,
+   "no-final-linebreak": 92,
+   "mixed-eol,non-ascii,trailing-linebreak": 54,
+   "mixed-eol,no-final-linebreak,non-ascii": 52,
+   "non-ascii,trailing-linebreak": 17,
+   "no-final-linebreak,non-ascii": 16,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "bom,trailing-linebreak": 4,
+   "bom,no-final-linebreak": 4,
+   "bom,mixed-eol,non-ascii,trailing-linebreak": 2,
+   "bom,mixed-eol,no-final-linebreak,non-ascii": 2,
+   "blank-line,mixed-eol,trailing-blank-line,trailing-linebreak": 2
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 127,
+   "non-ascii": 17,
+   "bom": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "ragged": 404,
+   "mixed-eol": 364,
+   "trailing-linebreak": 209,
+   "no-final-linebreak": 201,
+   "non-ascii": 40,
+   "blank-line": 17,
+   "bom": 10,
+   "bare-cr": 7,
+   "trailing-blank-line": 4
+  },
+  "CSV_MISPARSE": {
+   "ragged": 295,
+   "trailing-linebreak": 150,
+   "no-final-linebreak": 147,
+   "non-ascii": 32,
+   "bom": 10,
+   "blank-line": 8,
+   "mixed-eol": 3,
+   "header-schema-only": 2,
+   "trailing-blank-line": 2
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol": 462,
+   "trailing-linebreak": 359,
+   "no-final-linebreak": 331,
+   "non-ascii": 143,
+   "bom": 39,
+   "blank-line": 3,
+   "trailing-blank-line": 2
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

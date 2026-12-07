@@ -1,0 +1,74 @@
+{
+ "impl": "rust-jiff-timestamp",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "jiff-timestamp"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust jiff 1.1.0 Timestamp::from_str",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 21,
+  "DT_LEAP_POLICY|info": 67,
+  "DT_OK|-": 6989,
+  "DT_REJECT_RFC3339|minor": 2280,
+  "DT_REJECT_RFC3339|serious": 667
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 12,
+   "mixed-basic-extended": 6,
+   "syntax": 3
+  },
+  "DT_LEAP_POLICY": {
+   "real": 38,
+   "nonreal": 29
+  },
+  "DT_REJECT_RFC3339": {
+   "frac>9": 1081,
+   "core": 667,
+   "frac>9,space-sep": 540,
+   "space-sep": 333,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "frac>9,leap-second": 1,
+   "leap-second": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 21
+  },
+  "DT_LEAP_POLICY": {
+   "leap-second": 67,
+   "leap-real": 38,
+   "leap-nonreal": 29,
+   "lower-t": 2,
+   "lower-z": 2,
+   "basic-format": 2,
+   "space-sep": 1,
+   "unknown-offset": 1,
+   "year-0000": 1,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "frac>9": 1946,
+   "lower-t": 981,
+   "space-sep": 981,
+   "lower-z": 327,
+   "unknown-offset": 327,
+   "year-0000": 324,
+   "-": 260,
+   "leap-second": 2,
+   "leap-real": 1,
+   "leap-nonreal": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

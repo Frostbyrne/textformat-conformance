@@ -1,0 +1,16 @@
+# Pinned (exact) for CPython 3.14, binary wheels only. Resolved 2026-12-07.
+pandas==3.1.2
+numpy==2.5.5
+python-dateutil==4.0.0
+tzdata==2026.6
+polars==2.2.0
+polars-runtime-32==2.2.0
+duckdb==2.0.1
+clevercsv==0.8.5
+chardet==7.7.0
+regex==2026.12.6
+packaging==26.4
+pendulum==3.3.0
+ciso8601==2.4.1
+iso8601==2.1.0
+arrow==1.4.0

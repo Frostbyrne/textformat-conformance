@@ -1,0 +1,64 @@
+{
+ "impl": "php-fromformat-rfc3339",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "php-fromformat-rfc3339"
+ ],
+ "dir": "harness/misc",
+ "version": "php-fromformat-rfc3339 (php 8.5.8, ext/date 8.5.8)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.2,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 130,
+  "DT_ACCEPT_INVALID|serious": 438,
+  "DT_OK|-": 1533,
+  "DT_REJECT_RFC3339|minor": 4606,
+  "DT_REJECT_RFC3339|serious": 3317
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "impossible-date": 378,
+   "offset-range": 70,
+   "syntax": 57,
+   "hour-range": 41,
+   "minute-range": 12,
+   "second-range": 7,
+   "mixed-basic-extended": 3
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 3317,
+   "space-sep": 1665,
+   "frac>9": 1081,
+   "year-0000": 657,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 4,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 568
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "space-sep": 2647,
+   "frac>9": 1946,
+   "year-0000": 1314,
+   "-": 1292,
+   "lower-z": 877,
+   "unknown-offset": 876,
+   "leap-real": 6,
+   "leap-second": 6
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

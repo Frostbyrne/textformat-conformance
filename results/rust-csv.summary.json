@@ -1,0 +1,67 @@
+{
+ "impl": "rust-csv",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "csv"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust csv 1.4.0 (csv-core 0.1.13) ReaderBuilder default + has_headers(false)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 1.2,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 212,
+  "CSV_AMBIGUOUS_DIFF|info": 733,
+  "CSV_OK|-": 1875
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 200,
+   "unterminated-quote": 5,
+   "chars-after-closing-quote": 4,
+   "bare-cr": 3
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "mixed-eol,ragged,trailing-linebreak": 159,
+   "mixed-eol,no-final-linebreak,ragged": 153,
+   "ragged,trailing-linebreak": 139,
+   "no-final-linebreak,ragged": 137,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 20,
+   "mixed-eol,no-final-linebreak,non-ascii,ragged": 20,
+   "non-ascii,ragged,trailing-linebreak": 16,
+   "no-final-linebreak,non-ascii,ragged": 16,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bare-cr": 10,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 178,
+   "non-ascii": 25,
+   "bom": 6,
+   "bare-cr": 3
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "ragged": 699,
+   "trailing-linebreak": 375,
+   "mixed-eol": 370,
+   "no-final-linebreak": 348,
+   "non-ascii": 72,
+   "blank-line": 43,
+   "trailing-blank-line": 19,
+   "bom": 19,
+   "bare-cr": 10,
+   "header-schema-only": 2
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

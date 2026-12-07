@@ -1,0 +1,54 @@
+{
+ "impl": "ruby-time-iso8601",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "ruby-time-iso8601"
+ ],
+ "dir": "harness/misc",
+ "version": "ruby-time-iso8601 (ruby 3.4.10p104, time 0.4.1)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.4,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 112,
+  "DT_ACCEPT_INVALID|serious": 104,
+  "DT_OK|-": 7161,
+  "DT_REJECT_RFC3339|minor": 2647
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "impossible-date": 99,
+   "syntax": 61,
+   "offset-range": 48,
+   "hour-range": 3,
+   "mixed-basic-extended": 3,
+   "minute-range": 2
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 1665,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second,space-sep": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 216
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 2647,
+   "frac>9": 648,
+   "year-0000": 441,
+   "lower-z": 294,
+   "unknown-offset": 294,
+   "leap-real": 1,
+   "leap-second": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

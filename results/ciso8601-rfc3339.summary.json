@@ -1,0 +1,58 @@
+{
+ "impl": "ciso8601-rfc3339",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "ciso8601-rfc3339"
+ ],
+ "dir": "harness/python",
+ "version": "ciso8601 2.4.1 parse_rfc3339",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.2,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_OK|-": 6983,
+  "DT_PRECISION_LOSS|info": 1625,
+  "DT_REJECT_RFC3339|minor": 1416
+ },
+ "by_sub": {
+  "DT_PRECISION_LOSS": {
+   "sub-second": 1625
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 693,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_PRECISION_LOSS": {
+   "frac>9": 810,
+   "lower-t": 540,
+   "space-sep": 540,
+   "-": 215,
+   "lower-z": 180,
+   "unknown-offset": 180
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 1351,
+   "lower-t": 443,
+   "space-sep": 442,
+   "frac>9": 325,
+   "lower-z": 149,
+   "unknown-offset": 148,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

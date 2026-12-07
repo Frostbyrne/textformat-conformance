@@ -1,0 +1,86 @@
+{
+ "impl": "pendulum-parse",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "pendulum-parse"
+ ],
+ "dir": "harness/python",
+ "version": "pendulum 3.3.0 parse (defaults: strict=True, tz=UTC)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.4,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 54,
+  "DT_ACCEPT_INVALID|serious": 1,
+  "DT_OFFSET_POLICY|info": 53,
+  "DT_OK|-": 4839,
+  "DT_PRECISION_LOSS|info": 966,
+  "DT_REJECT_RFC3339|minor": 2261,
+  "DT_REJECT_RFC3339|serious": 1850
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 48,
+   "mixed-basic-extended": 4,
+   "syntax": 2,
+   "impossible-date": 1
+  },
+  "DT_OFFSET_POLICY": {
+   "naive-reported-as-utc": 53
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 966
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "year-0000": 693,
+   "frac>9": 600,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "space-sep": 185,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 55
+  },
+  "DT_OFFSET_POLICY": {
+   "local": 53,
+   "date-only": 44,
+   "week-date": 8,
+   "ordinal-date": 3,
+   "reduced-date": 3,
+   "reduced-time": 2,
+   "basic-format": 1
+  },
+  "DT_PRECISION_LOSS": {
+   "frac>9": 480,
+   "space-sep": 480,
+   "-": 215,
+   "unknown-offset": 120,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "year-0000": 1351,
+   "frac>9": 985,
+   "lower-z": 884,
+   "space-sep": 687,
+   "unknown-offset": 393,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

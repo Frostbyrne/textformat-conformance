@@ -1,0 +1,92 @@
+{
+ "impl": "java-opencsv-rfc4180",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-java",
+  "opencsv-rfc4180"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "OpenCSV 5.12.0 CSVReaderBuilder.withCSVParser(new RFC4180Parser()).readNext",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 6.2,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 264,
+  "CSV_AMBIGUOUS_DIFF|info": 319,
+  "CSV_MISPARSE|serious": 429,
+  "CSV_OK|-": 1808
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 233,
+   "bare-cr": 30,
+   "chars-after-closing-quote": 1
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 181,
+   "bom,trailing-linebreak": 27,
+   "bom,no-final-linebreak": 26,
+   "bare-cr,non-ascii": 24,
+   "bom,mixed-eol,trailing-linebreak": 12,
+   "bom,mixed-eol,no-final-linebreak": 11,
+   "bare-cr,bom": 6,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "bom,ragged,trailing-linebreak": 4,
+   "bom,no-final-linebreak,ragged": 4,
+   "bom,non-ascii,trailing-linebreak": 4,
+   "bom,no-final-linebreak,non-ascii": 4,
+   "bom,mixed-eol,non-ascii,trailing-linebreak": 2,
+   "bom,mixed-eol,no-final-linebreak,non-ascii": 2
+  },
+  "CSV_MISPARSE": {
+   "trailing-linebreak": 102,
+   "no-final-linebreak": 100,
+   "mixed-eol,trailing-linebreak": 48,
+   "mixed-eol,no-final-linebreak": 46,
+   "mixed-eol,ragged,trailing-linebreak": 20,
+   "mixed-eol,no-final-linebreak,ragged": 20,
+   "ragged,trailing-linebreak": 16,
+   "no-final-linebreak,ragged": 16,
+   "non-ascii,trailing-linebreak": 16,
+   "no-final-linebreak,non-ascii": 16,
+   "mixed-eol,non-ascii,trailing-linebreak": 8,
+   "mixed-eol,no-final-linebreak,non-ascii": 8,
+   "bom,no-final-linebreak": 5,
+   "bom,trailing-linebreak": 4,
+   "bom,mixed-eol,trailing-linebreak": 2
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 203,
+   "bare-cr": 30,
+   "non-ascii": 25,
+   "bom": 6
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 211,
+   "bom": 114,
+   "trailing-linebreak": 55,
+   "no-final-linebreak": 52,
+   "mixed-eol": 37,
+   "non-ascii": 36,
+   "ragged": 18,
+   "empty-doc": 1,
+   "blank-line": 1,
+   "trailing-blank-line": 1
+  },
+  "CSV_MISPARSE": {
+   "trailing-linebreak": 216,
+   "no-final-linebreak": 213,
+   "mixed-eol": 154,
+   "ragged": 72,
+   "non-ascii": 48,
+   "bom": 13
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

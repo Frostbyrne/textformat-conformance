@@ -1,0 +1,121 @@
+{
+ "impl": "python-stdlib",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python-selftest/./run"
+ ],
+ "dir": "harness/python-selftest",
+ "version": "CPython 3.14.6 csv(excel dialect, defaults) + datetime.fromisoformat",
+ "seconds": 1.4,
+ "tested": {
+  "csv": 2820,
+  "dt": 10024
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 255,
+  "CSV_AMBIGUOUS_DIFF|info": 401,
+  "CSV_OK|-": 2161,
+  "CSV_REJECT_VALID|serious": 3,
+  "DT_ACCEPT_INVALID|info": 82,
+  "DT_OK|-": 6345,
+  "DT_PRECISION_LOSS|info": 1446,
+  "DT_REJECT_RFC3339|minor": 1781,
+  "DT_REJECT_RFC3339|serious": 370
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 236,
+   "bare-cr": 9,
+   "unterminated-quote": 6,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 202,
+   "bom,trailing-linebreak": 31,
+   "bom,no-final-linebreak": 31,
+   "bare-cr,non-ascii": 24,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bom": 6,
+   "bare-cr,bom": 6,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,no-final-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 2,
+   "non-ascii,trailing-linebreak": 1
+  },
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 48,
+   "syntax": 28,
+   "mixed-basic-extended": 6
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 1446
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 693,
+   "core": 370,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "space-sep": 185,
+   "frac>9": 120,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 221,
+   "non-ascii": 25,
+   "bare-cr": 9
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 232,
+   "bom": 133,
+   "trailing-linebreak": 92,
+   "no-final-linebreak": 70,
+   "mixed-eol": 49,
+   "blank-line": 43,
+   "ragged": 37,
+   "non-ascii": 36,
+   "trailing-blank-line": 19,
+   "empty-doc": 1
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 3,
+   "non-ascii": 1
+  },
+  "DT_ACCEPT_INVALID": {
+   "-": 82
+  },
+  "DT_PRECISION_LOSS": {
+   "frac>9": 720,
+   "lower-t": 480,
+   "space-sep": 480,
+   "-": 215,
+   "unknown-offset": 180,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 1351,
+   "lower-z": 884,
+   "lower-t": 688,
+   "space-sep": 687,
+   "frac>9": 505,
+   "unknown-offset": 148,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

@@ -1,0 +1,63 @@
+{
+ "impl": "sqlite3-import",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "sqlite3-import"
+ ],
+ "dir": "harness/misc",
+ "version": "sqlite3-import (sqlite3 CLI 3.53.4)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 10.5,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 260,
+  "CSV_AMBIGUOUS_DIFF|info": 233,
+  "CSV_MISPARSE|serious": 2,
+  "CSV_OK|-": 2324,
+  "CSV_REJECT_VALID|serious": 1
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 242,
+   "bare-cr": 8,
+   "unterminated-quote": 6,
+   "chars-after-closing-quote": 4
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 203,
+   "bare-cr,non-ascii": 24,
+   "bare-cr,bom": 6
+  },
+  "CSV_MISPARSE": {
+   "control-char,no-final-linebreak": 2
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 221,
+   "non-ascii": 25,
+   "bare-cr": 8,
+   "bom": 6
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 233,
+   "non-ascii": 24,
+   "bom": 6
+  },
+  "CSV_MISPARSE": {
+   "control-char": 2,
+   "no-final-linebreak": 2
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

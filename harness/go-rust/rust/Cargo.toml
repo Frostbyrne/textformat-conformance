@@ -1,0 +1,15 @@
+[package]
+name = "rsharness"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+csv = "=1.4.0"
+chrono = "=0.4.45"
+time = { version = "=0.3.55", features = ["parsing", "formatting"] }
+jiff = "=1.1.0"
+serde_json = "=1.0.157"
+
+[profile.release]
+opt-level = 2

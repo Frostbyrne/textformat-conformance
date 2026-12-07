@@ -1,0 +1,88 @@
+{
+ "impl": "js-date-fns-parseISO",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/js/./run",
+  "date-fns-parseISO"
+ ],
+ "dir": "harness/js",
+ "version": "js-date-fns-parseISO: date-fns 4.4.0 parseISO on node 22.23.4",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.4,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 129,
+  "DT_ACCEPT_INVALID|serious": 1,
+  "DT_OK|-": 4852,
+  "DT_PRECISION_LOSS|info": 815,
+  "DT_PRECISION_LOSS|serious": 618,
+  "DT_REJECT_RFC3339|minor": 1450,
+  "DT_REJECT_RFC3339|serious": 1850,
+  "DT_WRONG_INSTANT|serious": 309
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 104,
+   "offset-range": 19,
+   "mixed-basic-extended": 6,
+   "impossible-date": 1
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 815,
+   "rounds-into-other-second": 618
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "frac>9": 600,
+   "year-0000": 370,
+   "space-sep": 185,
+   "frac>9,year-0000": 120,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "space-sep,year-0000": 37,
+   "frac>9,space-sep,year-0000": 12,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 309
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 130
+  },
+  "DT_PRECISION_LOSS": {
+   "space-sep": 711,
+   "frac>9": 474,
+   "-": 381,
+   "unknown-offset": 180,
+   "year-0000": 144,
+   "comma-frac": 1,
+   "local": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "lower-z": 884,
+   "frac>9": 793,
+   "year-0000": 540,
+   "unknown-offset": 295,
+   "space-sep": 295,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  },
+  "DT_WRONG_INSTANT": {
+   "space-sep": 153,
+   "year-0000": 144,
+   "frac>9": 102,
+   "-": 51,
+   "unknown-offset": 36
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

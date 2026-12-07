@@ -1,0 +1,52 @@
+{
+ "impl": "rust-jiff-zoned",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "jiff-zoned"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust jiff 1.1.0 ZonedDateTime::from_str",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_OK|-": 1330,
+  "DT_REJECT_RFC3339|minor": 4702,
+  "DT_REJECT_RFC3339|serious": 3992
+ },
+ "by_sub": {
+  "DT_REJECT_RFC3339": {
+   "core": 3992,
+   "space-sep": 1665,
+   "frac>9": 1081,
+   "year-0000": 693,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "space-sep": 2647,
+   "-": 1956,
+   "frac>9": 1946,
+   "year-0000": 1351,
+   "lower-z": 884,
+   "unknown-offset": 884,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

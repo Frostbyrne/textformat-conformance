@@ -1,0 +1,60 @@
+{
+ "impl": "dotnet-dto-parseexact-iso",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-dotnet",
+  "dotnet-dto-parseexact-iso"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "DateTimeOffset.ParseExact(s, [\"yyyy'-'MM'-'dd'T'HH':'mm':'ss.FFFFFFFK\", \"yyyy'-'MM'-'dd'T'HH':'mm':'ss.FFFFFFFzzz\"], InvariantCulture, None) (.NET 10.0.9)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.2,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 10,
+  "DT_OK|-": 2719,
+  "DT_REJECT_RFC3339|minor": 4702,
+  "DT_REJECT_RFC3339|serious": 2593
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 7,
+   "mixed-basic-extended": 3
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 2593,
+   "space-sep": 1665,
+   "frac>9": 1081,
+   "year-0000": 693,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 10
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "space-sep": 2647,
+   "frac>9": 1946,
+   "year-0000": 1351,
+   "lower-z": 884,
+   "unknown-offset": 738,
+   "-": 703,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

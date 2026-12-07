@@ -1,0 +1,67 @@
+{
+ "impl": "ruby-time-new",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "ruby-time-new"
+ ],
+ "dir": "harness/misc",
+ "version": "ruby-time-new (ruby 3.4.10p104, time 0.4.1)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.2,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 51,
+  "DT_ACCEPT_INVALID|serious": 100,
+  "DT_OK|-": 6634,
+  "DT_REJECT_RFC3339|minor": 1387,
+  "DT_REJECT_RFC3339|serious": 1850,
+  "DT_WRONG_INSTANT|serious": 2
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "impossible-date": 99,
+   "syntax": 48,
+   "mixed-basic-extended": 3,
+   "hour-range": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "frac>9": 600,
+   "year-0000": 370,
+   "space-sep": 185,
+   "frac>9,year-0000": 120,
+   "frac>9,space-sep": 60,
+   "space-sep,year-0000": 37,
+   "frac>9,space-sep,year-0000": 12,
+   "leap-second": 3
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 2
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 151
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "lower-z": 884,
+   "frac>9": 792,
+   "year-0000": 539,
+   "unknown-offset": 294,
+   "space-sep": 294,
+   "leap-real": 3,
+   "leap-second": 3
+  },
+  "DT_WRONG_INSTANT": {
+   "date-only": 2,
+   "local": 2,
+   "ordinal-date": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

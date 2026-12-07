@@ -1,0 +1,91 @@
+{
+ "impl": "iso8601",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "iso8601"
+ ],
+ "dir": "harness/python",
+ "version": "iso8601 2.1.0 parse_date (default_timezone=UTC)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.3,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 86,
+  "DT_OFFSET_POLICY|info": 42,
+  "DT_OK|-": 4816,
+  "DT_PRECISION_LOSS|info": 966,
+  "DT_REJECT_RFC3339|minor": 2261,
+  "DT_REJECT_RFC3339|serious": 1850,
+  "DT_WRONG_INSTANT|serious": 3
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 48,
+   "syntax": 32,
+   "mixed-basic-extended": 6
+  },
+  "DT_OFFSET_POLICY": {
+   "naive-reported-as-utc": 42
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 966
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "year-0000": 693,
+   "frac>9": 600,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "space-sep": 185,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 3
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 86
+  },
+  "DT_OFFSET_POLICY": {
+   "local": 42,
+   "date-only": 34,
+   "reduced-time": 2,
+   "reduced-date": 2,
+   "basic-format": 1
+  },
+  "DT_PRECISION_LOSS": {
+   "frac>9": 480,
+   "space-sep": 480,
+   "-": 215,
+   "unknown-offset": 120,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "year-0000": 1351,
+   "frac>9": 985,
+   "lower-z": 884,
+   "space-sep": 687,
+   "unknown-offset": 393,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  },
+  "DT_WRONG_INSTANT": {
+   "frac-minute": 3,
+   "reduced-time": 3,
+   "comma-frac": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

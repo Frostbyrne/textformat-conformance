@@ -1,0 +1,32 @@
+{
+ "impl": "rust-chrono-iso",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "chrono-iso"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust chrono 0.4.45 DateTime::parse_from_str(\"%+\")",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 75,
+  "DT_OK|-": 9949
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 72,
+   "mixed-basic-extended": 3
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 75
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

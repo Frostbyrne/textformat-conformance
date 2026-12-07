@@ -1,0 +1,59 @@
+{
+ "impl": "java-zoneddatetime-parse",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-java",
+  "java-zoneddatetime-parse"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "java.time ZonedDateTime.parse (Temurin 21.0.13.1+2-LTS)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.5,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 6,
+  "DT_OK|-": 5063,
+  "DT_REJECT_RFC3339|minor": 4157,
+  "DT_REJECT_RFC3339|serious": 798
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 6
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 1665,
+   "frac>9": 1081,
+   "core": 798,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "year-0000": 148,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 6
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 2647,
+   "frac>9": 1946,
+   "lower-t": 1094,
+   "year-0000": 806,
+   "lower-z": 440,
+   "unknown-offset": 439,
+   "-": 428,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

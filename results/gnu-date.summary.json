@@ -1,0 +1,81 @@
+{
+ "impl": "gnu-date",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "gnu-date"
+ ],
+ "dir": "harness/misc",
+ "version": "gnu-date (date (GNU coreutils) 9.11)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 25.6,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 226,
+  "DT_OFFSET_POLICY|info": 884,
+  "DT_OK|-": 1095,
+  "DT_REJECT_RFC3339|minor": 66,
+  "DT_WRONG_INSTANT|serious": 7753
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 169,
+   "offset-range": 54,
+   "mixed-basic-extended": 3
+  },
+  "DT_OFFSET_POLICY": {
+   "minus-zero-reported-as-null": 884
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "offset": 7752,
+   "epoch": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 226
+  },
+  "DT_OFFSET_POLICY": {
+   "unknown-offset": 884,
+   "lower-t": 294,
+   "space-sep": 294,
+   "frac>9": 216,
+   "year-0000": 147,
+   "offset-hh": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29,
+   "lower-t": 2,
+   "lower-z": 2,
+   "space-sep": 1,
+   "unknown-offset": 1,
+   "frac>9": 1,
+   "year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "lower-t": 2352,
+   "space-sep": 2352,
+   "-": 1956,
+   "frac>9": 1729,
+   "year-0000": 1203,
+   "lower-z": 882,
+   "comma-frac": 3,
+   "reduced-time": 2,
+   "offset-hh": 2,
+   "local": 1,
+   "reduced-date": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

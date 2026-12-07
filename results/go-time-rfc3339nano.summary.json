@@ -1,0 +1,59 @@
+{
+ "impl": "go-time-rfc3339nano",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/goharness",
+  "rfc3339nano"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Go go1.26.5-X:nodwarf5 time.Parse(time.RFC3339Nano)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 70,
+  "DT_OK|-": 4302,
+  "DT_REJECT_RFC3339|minor": 3802,
+  "DT_REJECT_RFC3339|serious": 1850
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 64,
+   "syntax": 6
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1850,
+   "space-sep": 1665,
+   "frac>9": 600,
+   "frac>9,space-sep": 540,
+   "year-0000": 370,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 120,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 70
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "space-sep": 2647,
+   "frac>9": 1369,
+   "year-0000": 932,
+   "lower-z": 884,
+   "unknown-offset": 589,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

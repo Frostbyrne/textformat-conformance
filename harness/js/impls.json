@@ -1,0 +1,14 @@
+{
+  "js-papaparse": ["./run", "papaparse"],
+  "js-csv-parse": ["./run", "csv-parse"],
+  "js-d3-dsv": ["./run", "d3-dsv"],
+  "js-fast-csv": ["./run", "fast-csv"],
+  "js-date-parse": ["./run", "date-parse"],
+  "js-new-date": ["./run", "new-date"],
+  "js-temporal-instant": ["./run", "temporal-instant"],
+  "js-luxon-fromISO": ["./run", "luxon-fromISO"],
+  "js-date-fns-parseISO": ["./run", "date-fns-parseISO"],
+  "js-dayjs": ["./run", "dayjs"],
+  "js-dayjs-utc": ["./run", "dayjs-utc"],
+  "js-moment-parseZone": ["./run", "moment-parseZone"]
+}

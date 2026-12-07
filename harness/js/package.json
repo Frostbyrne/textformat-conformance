@@ -1,0 +1,17 @@
+{
+  "name": "textformat-conformance-js-harness",
+  "private": true,
+  "type": "module",
+  "description": "JS CSV / date-time harness (see harness.mjs). Exact versions; package-lock.json pins the tree.",
+  "dependencies": {
+    "papaparse": "5.7.1",
+    "csv-parse": "7.0.3",
+    "d3-dsv": "3.0.2",
+    "fast-csv": "5.0.8",
+    "@js-temporal/polyfill": "0.5.1",
+    "luxon": "3.7.2",
+    "date-fns": "4.4.0",
+    "dayjs": "1.11.23",
+    "moment": "2.31.0"
+  }
+}

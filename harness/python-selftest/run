@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3.14 -I "$(dirname "$0")/harness.py"

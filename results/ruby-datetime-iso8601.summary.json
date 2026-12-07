@@ -1,0 +1,105 @@
+{
+ "impl": "ruby-datetime-iso8601",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/misc/./run",
+  "ruby-datetime-iso8601"
+ ],
+ "dir": "harness/misc",
+ "version": "ruby-datetime-iso8601 (ruby 3.4.10p104, date 3.4.1)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.3,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 139,
+  "DT_ACCEPT_INVALID|serious": 2,
+  "DT_LEAP_POLICY|info": 68,
+  "DT_OFFSET_POLICY|info": 55,
+  "DT_OK|-": 6148,
+  "DT_REJECT_RFC3339|minor": 2647,
+  "DT_REJECT_RFC3339|serious": 1,
+  "DT_WRONG_INSTANT|serious": 974
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 72,
+   "syntax": 64,
+   "mixed-basic-extended": 3,
+   "hour-range": 1,
+   "impossible-date": 1
+  },
+  "DT_LEAP_POLICY": {
+   "real": 38,
+   "nonreal": 30
+  },
+  "DT_OFFSET_POLICY": {
+   "naive-reported-as-utc": 55
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 1665,
+   "frac>9,space-sep": 540,
+   "space-sep,year-0000": 333,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second,space-sep": 1,
+   "core": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "epoch": 974
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 141
+  },
+  "DT_LEAP_POLICY": {
+   "leap-second": 68,
+   "leap-real": 38,
+   "leap-nonreal": 30,
+   "lower-t": 2,
+   "lower-z": 2,
+   "basic-format": 2,
+   "unknown-offset": 1,
+   "frac>9": 1,
+   "local": 1,
+   "comma-frac": 1
+  },
+  "DT_OFFSET_POLICY": {
+   "local": 55,
+   "date-only": 47,
+   "week-date": 7,
+   "ordinal-date": 3,
+   "reduced-date": 2,
+   "leap-nonreal": 1,
+   "leap-second": 1,
+   "basic-format": 1,
+   "reduced-time": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "space-sep": 2647,
+   "frac>9": 648,
+   "year-0000": 441,
+   "lower-z": 294,
+   "unknown-offset": 294,
+   "leap-real": 1,
+   "leap-second": 1,
+   "-": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "year-0000": 910,
+   "lower-t": 441,
+   "frac>9": 216,
+   "lower-z": 98,
+   "unknown-offset": 98,
+   "-": 55,
+   "local": 9,
+   "date-only": 8,
+   "leap-nonreal": 1,
+   "leap-second": 1,
+   "reduced-date": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

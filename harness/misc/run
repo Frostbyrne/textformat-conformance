@@ -1,0 +1,8 @@
+#!/bin/sh
+# usage: ./run IMPL   (see impls.json)
+D="$(cd "$(dirname "$0")" && pwd)"
+case "$1" in
+  ruby-*) TZ='<LCL>-13:17:43' LC_ALL=C.UTF-8 exec ruby -E UTF-8:UTF-8 "$D/harness.rb" "$@";;
+  php-*)  exec php -n -d date.timezone=UTC -d error_reporting=0 -d display_errors=stderr "$D/harness.php" "$@";;
+  *)      exec python3 -I "$D/harness_cli.py" "$@";;
+esac

@@ -1,0 +1,86 @@
+{
+ "impl": "dotnet-sylvan",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/jvm-dotnet/./run-dotnet",
+  "sylvan"
+ ],
+ "dir": "harness/jvm-dotnet",
+ "version": "Sylvan.Data.Csv 1.4.4 CsvDataReader(HasHeaders=false, Delimiter=',') (.NET 10.0.9)",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 1.6,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 248,
+  "CSV_AMBIGUOUS_DIFF|info": 356,
+  "CSV_MISPARSE|serious": 4,
+  "CSV_OK|-": 2208,
+  "CSV_REJECT_VALID|serious": 4
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 236,
+   "bare-cr": 12
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 205,
+   "bom,trailing-linebreak": 31,
+   "bom,no-final-linebreak": 31,
+   "bare-cr,non-ascii": 18,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "bom": 6,
+   "bare-cr,bom": 6,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "bom,ragged,trailing-linebreak": 4,
+   "bom,no-final-linebreak,ragged": 4,
+   "bom,non-ascii,trailing-linebreak": 4,
+   "bom,no-final-linebreak,non-ascii": 4,
+   "bom,mixed-eol,non-ascii,trailing-linebreak": 2
+  },
+  "CSV_MISPARSE": {
+   "non-ascii,trailing-linebreak": 1,
+   "no-final-linebreak,non-ascii": 1,
+   "mixed-eol,non-ascii,trailing-linebreak": 1,
+   "mixed-eol,no-final-linebreak,non-ascii": 1
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 3,
+   "non-ascii,trailing-linebreak": 1
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 211,
+   "non-ascii": 31,
+   "bare-cr": 12
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "bare-cr": 229,
+   "bom": 133,
+   "trailing-linebreak": 61,
+   "no-final-linebreak": 59,
+   "mixed-eol": 41,
+   "non-ascii": 30,
+   "ragged": 18,
+   "empty-doc": 1,
+   "blank-line": 1,
+   "trailing-blank-line": 1
+  },
+  "CSV_MISPARSE": {
+   "non-ascii": 4,
+   "trailing-linebreak": 2,
+   "no-final-linebreak": 2,
+   "mixed-eol": 2
+  },
+  "CSV_REJECT_VALID": {
+   "trailing-linebreak": 4,
+   "non-ascii": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

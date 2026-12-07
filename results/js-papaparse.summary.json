@@ -1,0 +1,106 @@
+{
+ "impl": "js-papaparse",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/js/./run",
+  "papaparse"
+ ],
+ "dir": "harness/js",
+ "version": "js-papaparse: papaparse 5.7.1 Papa.parse(header:false, defaults incl. delimiter auto-detect) on node 22.23.4",
+ "skipped_ops": [
+  "dt"
+ ],
+ "seconds": 1.8,
+ "tested": {
+  "csv": 2820
+ },
+ "counts": {
+  "CSV_ACCEPT_INVALID|info": 414,
+  "CSV_AMBIGUOUS_DIFF|info": 839,
+  "CSV_MISPARSE|serious": 445,
+  "CSV_OK|-": 812,
+  "CSV_REJECT_VALID|serious": 310
+ },
+ "by_sub": {
+  "CSV_ACCEPT_INVALID": {
+   "bare-quote": 238,
+   "bare-cr": 175,
+   "chars-after-closing-quote": 1
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "trailing-linebreak": 402,
+   "ragged,trailing-linebreak": 139,
+   "non-ascii,trailing-linebreak": 117,
+   "mixed-eol,ragged,trailing-linebreak": 44,
+   "mixed-eol,no-final-linebreak,ragged": 42,
+   "bom,trailing-linebreak": 31,
+   "non-ascii,ragged,trailing-linebreak": 16,
+   "blank-line,trailing-blank-line,trailing-linebreak": 10,
+   "bare-cr": 6,
+   "blank-line,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-linebreak": 5,
+   "blank-line,ragged,trailing-blank-line,trailing-linebreak": 5,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 4,
+   "mixed-eol,no-final-linebreak,non-ascii,ragged": 4,
+   "bom,ragged,trailing-linebreak": 4
+  },
+  "CSV_MISPARSE": {
+   "mixed-eol,ragged,trailing-linebreak": 115,
+   "mixed-eol,no-final-linebreak,ragged": 102,
+   "mixed-eol,trailing-linebreak": 60,
+   "mixed-eol,no-final-linebreak": 44,
+   "mixed-eol,non-ascii,trailing-linebreak": 23,
+   "mixed-eol,no-final-linebreak,non-ascii": 21,
+   "mixed-eol,non-ascii,ragged,trailing-linebreak": 16,
+   "mixed-eol,no-final-linebreak,non-ascii,ragged": 15,
+   "bom,mixed-eol,trailing-linebreak": 14,
+   "bom,mixed-eol,no-final-linebreak": 13,
+   "bom,mixed-eol,ragged,trailing-linebreak": 5,
+   "bom,mixed-eol,no-final-linebreak,ragged": 5,
+   "bom,mixed-eol,non-ascii,trailing-linebreak": 2,
+   "bom,mixed-eol,no-final-linebreak,non-ascii": 2,
+   "blank-line,mixed-eol,ragged,trailing-linebreak": 2
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol,trailing-linebreak": 123,
+   "mixed-eol,no-final-linebreak": 121,
+   "mixed-eol,non-ascii,trailing-linebreak": 33,
+   "mixed-eol,no-final-linebreak,non-ascii": 33
+  }
+ },
+ "by_tag": {
+  "CSV_ACCEPT_INVALID": {
+   "-": 208,
+   "bare-cr": 175,
+   "non-ascii": 43,
+   "bom": 12
+  },
+  "CSV_AMBIGUOUS_DIFF": {
+   "trailing-linebreak": 787,
+   "ragged": 263,
+   "non-ascii": 145,
+   "mixed-eol": 94,
+   "no-final-linebreak": 46,
+   "bom": 40,
+   "blank-line": 26,
+   "trailing-blank-line": 16,
+   "bare-cr": 6
+  },
+  "CSV_MISPARSE": {
+   "mixed-eol": 445,
+   "ragged": 263,
+   "trailing-linebreak": 241,
+   "no-final-linebreak": 204,
+   "non-ascii": 79,
+   "bom": 41,
+   "blank-line": 8,
+   "trailing-blank-line": 3
+  },
+  "CSV_REJECT_VALID": {
+   "mixed-eol": 310,
+   "trailing-linebreak": 156,
+   "no-final-linebreak": 154,
+   "non-ascii": 66
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

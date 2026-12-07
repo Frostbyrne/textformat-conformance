@@ -1,0 +1,72 @@
+{
+ "impl": "py-fromisoformat",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "py-fromisoformat"
+ ],
+ "dir": "harness/python",
+ "version": "CPython 3.14.6 datetime.fromisoformat",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.2,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 82,
+  "DT_OK|-": 6345,
+  "DT_PRECISION_LOSS|info": 1446,
+  "DT_REJECT_RFC3339|minor": 1781,
+  "DT_REJECT_RFC3339|serious": 370
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "offset-range": 48,
+   "syntax": 28,
+   "mixed-basic-extended": 6
+  },
+  "DT_PRECISION_LOSS": {
+   "sub-second": 1446
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 693,
+   "core": 370,
+   "space-sep,year-0000": 333,
+   "frac>9,year-0000": 216,
+   "space-sep": 185,
+   "frac>9": 120,
+   "frac>9,space-sep,year-0000": 108,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 82
+  },
+  "DT_PRECISION_LOSS": {
+   "frac>9": 720,
+   "lower-t": 480,
+   "space-sep": 480,
+   "-": 215,
+   "unknown-offset": 180,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "year-0000": 1351,
+   "lower-z": 884,
+   "lower-t": 688,
+   "space-sep": 687,
+   "frac>9": 505,
+   "unknown-offset": 148,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

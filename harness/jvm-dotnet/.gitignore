@@ -1,0 +1,6 @@
+vendor/
+build/
+run-java
+run-dotnet
+dotnet/obj/
+dotnet/bin/

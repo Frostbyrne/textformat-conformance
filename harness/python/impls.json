@@ -1,0 +1,18 @@
+{
+  "py-csv": ["./run", "py-csv"],
+  "pandas-c": ["./run", "pandas-c"],
+  "pandas-python": ["./run", "pandas-python"],
+  "polars": ["./run", "polars"],
+  "duckdb": ["./run", "duckdb"],
+  "duckdb-comma": ["./run", "duckdb-comma"],
+  "clevercsv": ["./run", "clevercsv"],
+  "py-fromisoformat": ["./run", "py-fromisoformat"],
+  "dateutil-isoparse": ["./run", "dateutil-isoparse"],
+  "pendulum-parse": ["./run", "pendulum-parse"],
+  "ciso8601-rfc3339": ["./run", "ciso8601-rfc3339"],
+  "ciso8601-datetime": ["./run", "ciso8601-datetime"],
+  "iso8601": ["./run", "iso8601"],
+  "arrow-get": ["./run", "arrow-get"],
+  "pandas-timestamp": ["./run", "pandas-timestamp"],
+  "numpy-datetime64": ["./run", "numpy-datetime64"]
+}

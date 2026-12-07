@@ -1,0 +1,88 @@
+{
+ "impl": "numpy-datetime64",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/python/./run",
+  "numpy-datetime64"
+ ],
+ "dir": "harness/python",
+ "version": "numpy 2.5.5 datetime64(str) (no tz support: offset_s always null)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.3,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 51,
+  "DT_OFFSET_POLICY|info": 590,
+  "DT_OK|-": 1271,
+  "DT_REJECT_RFC3339|minor": 1450,
+  "DT_REJECT_RFC3339|serious": 1852,
+  "DT_WRONG_INSTANT|serious": 5964
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 48,
+   "mixed-basic-extended": 3
+  },
+  "DT_OFFSET_POLICY": {
+   "minus-zero-reported-as-null": 590
+  },
+  "DT_REJECT_RFC3339": {
+   "core": 1852,
+   "frac>9": 600,
+   "year-0000": 370,
+   "space-sep": 185,
+   "frac>9,year-0000": 120,
+   "leap-second": 63,
+   "frac>9,space-sep": 60,
+   "space-sep,year-0000": 37,
+   "frac>9,space-sep,year-0000": 12,
+   "leap-second,space-sep": 1,
+   "frac>9,leap-second": 1,
+   "leap-second,year-0000": 1
+  },
+  "DT_WRONG_INSTANT": {
+   "offset": 4808,
+   "epoch": 1156
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 51
+  },
+  "DT_OFFSET_POLICY": {
+   "unknown-offset": 590,
+   "space-sep": 294,
+   "frac>9": 144,
+   "year-0000": 98,
+   "offset-hh": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "lower-t": 2648,
+   "lower-z": 884,
+   "frac>9": 793,
+   "year-0000": 540,
+   "unknown-offset": 295,
+   "space-sep": 295,
+   "leap-second": 66,
+   "leap-real": 37,
+   "leap-nonreal": 29,
+   "-": 2
+  },
+  "DT_WRONG_INSTANT": {
+   "space-sep": 2634,
+   "-": 2039,
+   "frac>9": 1778,
+   "year-0000": 1097,
+   "unknown-offset": 144,
+   "reduced-time": 3,
+   "date-only": 2,
+   "local": 2,
+   "offset-hh": 2,
+   "ordinal-date": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

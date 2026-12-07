@@ -1,0 +1,67 @@
+{
+ "impl": "js-temporal-instant",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/js/./run",
+  "temporal-instant"
+ ],
+ "dir": "harness/js",
+ "version": "js-temporal-instant: @js-temporal/polyfill 0.5.1 Temporal.Instant.from on node 22.23.4",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.6,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 9,
+  "DT_LEAP_POLICY|info": 68,
+  "DT_OK|-": 8001,
+  "DT_REJECT_RFC3339|minor": 1946
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "mixed-basic-extended": 6,
+   "syntax": 3
+  },
+  "DT_LEAP_POLICY": {
+   "real": 38,
+   "nonreal": 30
+  },
+  "DT_REJECT_RFC3339": {
+   "frac>9": 1081,
+   "frac>9,space-sep": 540,
+   "frac>9,year-0000": 216,
+   "frac>9,space-sep,year-0000": 108,
+   "frac>9,leap-second": 1
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 9
+  },
+  "DT_LEAP_POLICY": {
+   "leap-second": 68,
+   "leap-real": 38,
+   "leap-nonreal": 30,
+   "lower-t": 2,
+   "lower-z": 2,
+   "basic-format": 2,
+   "space-sep": 1,
+   "unknown-offset": 1,
+   "year-0000": 1,
+   "comma-frac": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "frac>9": 1946,
+   "lower-t": 648,
+   "space-sep": 648,
+   "year-0000": 324,
+   "lower-z": 216,
+   "unknown-offset": 216,
+   "leap-real": 1,
+   "leap-second": 1
+  }
+ },
+ "findings_file_cap_per_category": 400
+}

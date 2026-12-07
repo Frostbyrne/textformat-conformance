@@ -1,0 +1,55 @@
+{
+ "impl": "rust-time-rfc3339",
+ "argv": [
+  "/home/frost/textformat-conformance/harness/go-rust/./bin/rsharness",
+  "time-rfc3339"
+ ],
+ "dir": "harness/go-rust",
+ "version": "Rust time 0.3.55 OffsetDateTime::parse(Rfc3339)",
+ "skipped_ops": [
+  "csv"
+ ],
+ "seconds": 0.1,
+ "tested": {
+  "dt": 10024
+ },
+ "counts": {
+  "DT_ACCEPT_INVALID|info": 13,
+  "DT_LEAP_POLICY|info": 54,
+  "DT_OK|-": 9945,
+  "DT_REJECT_RFC3339|minor": 12
+ },
+ "by_sub": {
+  "DT_ACCEPT_INVALID": {
+   "syntax": 13
+  },
+  "DT_LEAP_POLICY": {
+   "real": 37,
+   "nonreal": 17
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-second": 12
+  }
+ },
+ "by_tag": {
+  "DT_ACCEPT_INVALID": {
+   "-": 13
+  },
+  "DT_LEAP_POLICY": {
+   "leap-second": 54,
+   "leap-real": 37,
+   "leap-nonreal": 17,
+   "lower-t": 2,
+   "lower-z": 2,
+   "space-sep": 1,
+   "unknown-offset": 1,
+   "frac>9": 1,
+   "year-0000": 1
+  },
+  "DT_REJECT_RFC3339": {
+   "leap-nonreal": 12,
+   "leap-second": 12
+  }
+ },
+ "findings_file_cap_per_category": 400
+}
