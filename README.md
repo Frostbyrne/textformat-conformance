@@ -11,7 +11,7 @@ Corpus: 2,820 CSV documents and 10,024 date-time inputs, generated deterministic
 |---|---|
 | **Sylvan.Data.Csv** 1.4.4 | An extra empty record appears when a quoted field contains a bare CR and the record-ending CRLF falls at a 32-character buffer boundary |
 | **DuckDB** 2.0.1 `read_csv` | A CR inside a quoted field makes newline auto-detection choose `\r`, so valid documents are rejected even with delimiter, quote and escape pinned |
-| **.NET 10** `DateTimeOffset.Parse` / `XmlConvert` | Fractions with 8 or more digits are rounded into the next second, day or year (`…23:59:59.999999999Z` becomes the next year); `9999-12-31T23:59:59.99999999Z` is rejected |
+| **.NET 10** `DateTimeOffset.Parse` / `XmlConvert` | Fractions with 8 or more digits are rounded into the next second, day or year (`…23:59:59.999999999Z` becomes the next year); `9999-12-31T23:59:59.99999999Z` is rejected. **Acknowledged; won't change, documented** ([#138845](https://github.com/dotnet/runtime/issues/138845)) |
 | **time** (Rust) 0.3.55, ISO 8601 parser | Fractional minutes and hours go through floating point (`23:59,333Z` gives `:19.979999999`) |
 | **univocity-parsers** 2.9.1 | A NUL is dropped from the last quoted value when there is no final newline |
 | **@fast-csv/parse** 5.0.8 | U+FEFF is stripped from the last record when there is no final newline (`a\n﻿b` gives `["b"]`) |

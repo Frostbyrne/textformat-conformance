@@ -71,7 +71,7 @@
 | rust-jiff-timestamp | 667 | `Timestamp` range ends 9999-12-30T22:00Z (documented); lowercase | none |
 | rust-jiff-zoned | 3992 | requires `[zone]` | none |
 | java-instant/odt/zdt/iso-date-time | 798 each | ZoneOffset ±18:00 | none |
-| dotnet-dto-parse / dotnet-xmlconvert | 1357 / 2323 | ±14 h; lowercase (XmlConvert) | 8+ fraction digits rounded into the next second/day/year, and `9999-12-31T23:59:59.99999999Z` rejected: **dotnet-runtime.md (NEW)** |
+| dotnet-dto-parse / dotnet-xmlconvert | 1357 / 2323 | ±14 h; lowercase (XmlConvert) | 8+ fraction digits rounded into the next second/day/year, and `9999-12-31T23:59:59.99999999Z` rejected: **dotnet-runtime.md (NEW → acknowledged; won't change, documented; [#138845](https://github.com/dotnet/runtime/issues/138845))** |
 | dotnet-stj, parseexact-o, parseexact-iso | 2356 / 3876 / 2593 | fixed formats; ±14 h; lowercase | none |
 | ruby-time-iso8601 | 104 | day rollover documented (#5988, #21307) | minute 95 accepted via offset arithmetic: already fixed in time 0.5.0, **ruby-time.md** |
 | ruby-time-new | 1952 | lowercase; rollover; digit string = year | self-inconsistent Time for Feb 30: KNOWN Bug #22375 |

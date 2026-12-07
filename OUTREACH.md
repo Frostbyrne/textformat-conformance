@@ -27,3 +27,4 @@ Ready-to-file upstream reports, one per finding. Searches were done on 2026-12-0
 ## Responses and outcomes (maintenance pass 2026-12-07)
 - dotnet/runtime#138845: bot-tagged area-System.DateTime, untriaged. No human activity yet.
 | 2026-12-07 | dotnet/runtime#138845 | maintainer (tarekgh): rounding is preferred for Parse; STJ consistency left to STJ owners (links #27673). Replied with the MaxValue overflow edge case. |
+| 2026-12-07 | dotnet/runtime#138845 | resolved: maintainer confirmed the MaxValue rounding edge case; acknowledged; won't change, documented. STJ consistency left to its owners. |
