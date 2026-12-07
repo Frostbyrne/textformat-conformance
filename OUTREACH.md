@@ -17,3 +17,13 @@ Ready-to-file upstream reports, one per finding. Searches were done on 2026-12-0
 | Date | Item | Status |
 |---|---|---|
 | 2026-12-07 | all | drafted |
+| 2026-12-07 | 1 Sylvan | filed by monitor outreach fork: https://github.com/MarkPflug/Sylvan/issues/297 |
+| 2026-12-07 | 3 dotnet/runtime | filed: https://github.com/dotnet/runtime/issues/138845 |
+| 2026-12-07 | 5 univocity-parsers | filed: https://github.com/uniVocity/univocity-parsers/issues/554 |
+| 2026-12-07 | 6 fast-csv | filed: https://github.com/C2FO/fast-csv/issues/1335 |
+| 2026-12-07 | 8 date-fns #3194 | commented: https://github.com/date-fns/date-fns/issues/3194#issuecomment-7486338588 |
+| 2026-12-07 | 2 duckdb, 4 time-rs, 7 pandas | SKIPPED: project policy requires human-written reports (needs the user) |
+
+## Responses and outcomes (maintenance pass 2026-12-07)
+- dotnet/runtime#138845: bot-tagged area-System.DateTime, untriaged. No human activity yet.
+| 2026-12-07 | dotnet/runtime#138845 | maintainer (tarekgh): rounding is preferred for Parse; STJ consistency left to STJ owners (links #27673). Replied with the MaxValue overflow edge case. |
