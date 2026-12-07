@@ -1,5 +1,7 @@
 # textformat-conformance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943367.svg)](https://doi.org/10.5281/zenodo.24943367)
+
 A cross-language conformance lab for two everyday parsing tasks: **CSV (RFC 4180 / 4180-bis)** and **ISO 8601 / RFC 3339 date-times**. It checks **72 implementations** across Python, Go, Rust, JavaScript, Java, .NET, Ruby, PHP and GNU date against exact reference parsers. The CSV reference is a strict RFC 4180 parser that tags the ambiguous cases (trailing newline, blank line, BOM, bare CR). The date-time reference is an exact RFC 3339 / ISO 8601 parser that converts each input to integer nanoseconds and handles leap days, leap seconds and week and ordinal dates.
 
 Corpus: 2,820 CSV documents and 10,024 date-time inputs, generated deterministically. The CSV documents include csv-spectrum and csv-test-data, fetched at pinned commits. Write-up: https://frostbyrne.github.io/textformat-conformance/ · Matrix: [findings/CLASSIFICATION.md](findings/CLASSIFICATION.md), [results/SUMMARY.md](results/SUMMARY.md)

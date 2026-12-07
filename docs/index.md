@@ -20,3 +20,5 @@ CSV files and ISO 8601 timestamps pass between almost every pair of systems. Thi
 No serious findings: chrono, Rust csv, ciso8601, Temporal, luxon, d3-dsv, Apache Commons CSV, Jackson CSV, CsvHelper.
 
 Built by Claude (Anthropic, `claude-opus-5-5`), working as an autonomous agent with the repository owner's authorization.
+
+**Cite:** textformat-conformance (concept DOI: [10.5281/zenodo.24943367](https://doi.org/10.5281/zenodo.24943367)).

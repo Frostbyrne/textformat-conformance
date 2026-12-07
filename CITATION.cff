@@ -7,6 +7,7 @@ authors:
 type: software
 repository-code: "https://github.com/Frostbyrne/textformat-conformance"
 license: MIT
+doi: "10.5281/zenodo.24943367"
 version: "1.0.0"
 date-released: "2026-12-07"
 keywords: [csv, rfc4180, iso8601, rfc3339, datetime, conformance, differential-testing]
