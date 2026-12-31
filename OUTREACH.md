@@ -29,3 +29,4 @@ Ready-to-file upstream reports, one per finding. Searches were done on 2026-12-0
 | 2026-12-07 | dotnet/runtime#138845 | maintainer (tarekgh): rounding is preferred for Parse; STJ consistency left to STJ owners (links #27673). Replied with the MaxValue overflow edge case. |
 | 2026-12-07 | dotnet/runtime#138845 | resolved: maintainer confirmed the MaxValue rounding edge case; acknowledged; won't change, documented. STJ consistency left to its owners. |
 | 2026-12-12 | 6 fast-csv | #1335: an outside contributor (RafuCyberSec) reproduced it and is working on a fix (strip a BOM only at the very start of input, with tests for the last-record case). No reply needed. https://github.com/C2FO/fast-csv/issues/1335 |
+| 2026-12-30 | 1 Sylvan | #297: a third party verified that PR #299 fixes our case (bare CR before CRLF at a 32-char buffer boundary) and found a related LF case, addressed in PR #302. Both PRs open; no reply needed |
